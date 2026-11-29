@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 030 | 2026-11-30 | [GrokBot as your X radar: searching posts, tracking topics, and scheduled briefs](https://studygrokbot.com/issues/2026-11-30/) |
 | 029 | 2026-11-29 | [Privacy and data in GrokBot: the shared computer, outside content, and cleaning up](https://studygrokbot.com/issues/2026-11-29/) |
 | 028 | 2026-11-28 | [Event triggers in GrokBot: Slack triggers, webhooks, and run limits](https://studygrokbot.com/issues/2026-11-28/) |
 | 027 | 2026-11-27 | [Images and videos with GrokBot: pictures, first and last frames, and short clips](https://studygrokbot.com/issues/2026-11-27/) |
