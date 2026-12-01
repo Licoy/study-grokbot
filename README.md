@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 032 | 2026-12-02 | [When GrokBot takes initiative: suggested routines, sign-out alerts, and switching to triggers](https://studygrokbot.com/issues/2026-12-02/) |
 | 031 | 2026-12-01 | [Coding with GrokBot: handing repository work to a Cloud Agent](https://studygrokbot.com/issues/2026-12-01/) |
 | 030 | 2026-11-30 | [GrokBot as your X radar: searching posts, tracking topics, and scheduled briefs](https://studygrokbot.com/issues/2026-11-30/) |
 | 029 | 2026-11-29 | [Privacy and data in GrokBot: the shared computer, outside content, and cleaning up](https://studygrokbot.com/issues/2026-11-29/) |
