@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 036 | 2026-12-06 | [GrokBot and your office files: Google Docs, Sheets, Slides, and cloud drives](https://studygrokbot.com/issues/2026-12-06/) |
 | 035 | 2026-12-05 | [GrokBot as your travel desk: hotels, flights, and confirming bookings](https://studygrokbot.com/issues/2026-12-05/) |
 | 034 | 2026-12-04 | [GrokBot on your private network: Tailscale, routing through your desktop, and team setup scripts](https://studygrokbot.com/issues/2026-12-04/) |
 | 033 | 2026-12-03 | [GrokBot on watch: tracking changes on web pages and apps](https://studygrokbot.com/issues/2026-12-03/) |
