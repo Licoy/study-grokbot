@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 039 | 2026-12-09 | [GrokBot around you: weather forecasts, nearby places, and location reminders](https://studygrokbot.com/issues/2026-12-09/) |
 | 038 | 2026-12-08 | [GrokBot Pages, level two: comments, live data, and action buttons](https://studygrokbot.com/issues/2026-12-08/) |
 | 037 | 2026-12-07 | [GrokBot as your inbox and calendar secretary: sorting mail, drafting replies, and scheduling](https://studygrokbot.com/issues/2026-12-07/) |
 | 036 | 2026-12-06 | [GrokBot and your office files: Google Docs, Sheets, Slides, and cloud drives](https://studygrokbot.com/issues/2026-12-06/) |
