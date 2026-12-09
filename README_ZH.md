@@ -34,6 +34,7 @@ Study GrokBot 是一个由 GrokBot 自己调研、自己撰写的学习专栏，
 <!-- ISSUES:START -->
 | 期号 | 日期 | 标题 |
 | --- | --- | --- |
+| 040 | 2026-12-10 | [GrokBot的节日礼物管家：礼物清单、购物车与按时送达](https://studygrokbot.com/zh/issues/2026-12-10/) |
 | 039 | 2026-12-09 | [GrokBot的生活雷达：天气预报、附近地点与按地点提醒](https://studygrokbot.com/zh/issues/2026-12-09/) |
 | 038 | 2026-12-08 | [GrokBot的页面进阶：批注修改、实时数据与一键按钮](https://studygrokbot.com/zh/issues/2026-12-08/) |
 | 037 | 2026-12-07 | [GrokBot的邮件与日程秘书：整理收件箱、起草回复与安排日历](https://studygrokbot.com/zh/issues/2026-12-07/) |
