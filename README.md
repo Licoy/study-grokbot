@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 042 | 2026-12-12 | [Point and Chat in GrokBot: point at your screen, stack selections, and ask in place](https://studygrokbot.com/issues/2026-12-12/) |
 | 041 | 2026-12-11 | [GrokBot on your wrist and your health: Apple Watch calls, Apple Health data, and voice settings](https://studygrokbot.com/issues/2026-12-11/) |
 | 040 | 2026-12-10 | [GrokBot as your holiday gift concierge: gift lists, the cart, and on-time delivery](https://studygrokbot.com/issues/2026-12-10/) |
 | 039 | 2026-12-09 | [GrokBot around you: weather forecasts, nearby places, and location reminders](https://studygrokbot.com/issues/2026-12-09/) |

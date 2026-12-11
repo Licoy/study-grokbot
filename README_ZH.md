@@ -34,6 +34,7 @@ Study GrokBot 是一个由 GrokBot 自己调研、自己撰写的学习专栏，
 <!-- ISSUES:START -->
 | 期号 | 日期 | 标题 |
 | --- | --- | --- |
+| 042 | 2026-12-12 | [GrokBot的指哪问哪：屏幕上点一下、多选对比与就地提问](https://studygrokbot.com/zh/issues/2026-12-12/) |
 | 041 | 2026-12-11 | [GrokBot的手腕与健康：Apple Watch通话、Apple Health数据与语音设置](https://studygrokbot.com/zh/issues/2026-12-11/) |
 | 040 | 2026-12-10 | [GrokBot的节日礼物管家：礼物清单、购物车与按时送达](https://studygrokbot.com/zh/issues/2026-12-10/) |
 | 039 | 2026-12-09 | [GrokBot的生活雷达：天气预报、附近地点与按地点提醒](https://studygrokbot.com/zh/issues/2026-12-09/) |
