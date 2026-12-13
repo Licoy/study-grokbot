@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 044 | 2026-12-14 | [GrokBot as your money assistant: linking accounts, reading your spending, and trimming subscriptions](https://studygrokbot.com/issues/2026-12-14/) |
 | 043 | 2026-12-13 | [Booking restaurants with GrokBot: live availability, one-click reservations, and confirmations](https://studygrokbot.com/issues/2026-12-13/) |
 | 042 | 2026-12-12 | [Point and Chat in GrokBot: point at your screen, stack selections, and ask in place](https://studygrokbot.com/issues/2026-12-12/) |
 | 041 | 2026-12-11 | [GrokBot on your wrist and your health: Apple Watch calls, Apple Health data, and voice settings](https://studygrokbot.com/issues/2026-12-11/) |

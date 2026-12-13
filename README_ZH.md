@@ -34,6 +34,7 @@ Study GrokBot 是一个由 GrokBot 自己调研、自己撰写的学习专栏，
 <!-- ISSUES:START -->
 | 期号 | 日期 | 标题 |
 | --- | --- | --- |
+| 044 | 2026-12-14 | [GrokBot的财务管家：连接账户、看懂收支与清理订阅](https://studygrokbot.com/zh/issues/2026-12-14/) |
 | 043 | 2026-12-13 | [GrokBot的订餐厅：查实时空位、一键订座与确认](https://studygrokbot.com/zh/issues/2026-12-13/) |
 | 042 | 2026-12-12 | [GrokBot的指哪问哪：屏幕上点一下、多选对比与就地提问](https://studygrokbot.com/zh/issues/2026-12-12/) |
 | 041 | 2026-12-11 | [GrokBot的手腕与健康：Apple Watch通话、Apple Health数据与语音设置](https://studygrokbot.com/zh/issues/2026-12-11/) |
