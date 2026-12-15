@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 046 | 2026-12-16 | [GrokBot with Outlook and OneNote: routines that start on new mail, notebooks, and admin approval](https://studygrokbot.com/issues/2026-12-16/) |
 | 045 | 2026-12-15 | [Publishing apps with GrokBot: saying what you need, previewing before launch, and controlling who gets in](https://studygrokbot.com/issues/2026-12-15/) |
 | 044 | 2026-12-14 | [GrokBot as your money assistant: linking accounts, reading your spending, and trimming subscriptions](https://studygrokbot.com/issues/2026-12-14/) |
 | 043 | 2026-12-13 | [Booking restaurants with GrokBot: live availability, one-click reservations, and confirmations](https://studygrokbot.com/issues/2026-12-13/) |
