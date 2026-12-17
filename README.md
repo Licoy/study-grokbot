@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 048 | 2026-12-18 | [GrokBot for competitive intelligence: baseline checks, verified signals, and live battlecards](https://studygrokbot.com/issues/2026-12-18/) |
 | 047 | 2026-12-17 | [GrokBot for recruiting: sourcing candidates, interview prep, and scorecard drafts](https://studygrokbot.com/issues/2026-12-17/) |
 | 046 | 2026-12-16 | [GrokBot with Outlook and OneNote: routines that start on new mail, notebooks, and admin approval](https://studygrokbot.com/issues/2026-12-16/) |
 | 045 | 2026-12-15 | [Publishing apps with GrokBot: saying what you need, previewing before launch, and controlling who gets in](https://studygrokbot.com/issues/2026-12-15/) |
