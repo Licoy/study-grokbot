@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 050 | 2026-12-20 | [GrokBot for paid media: catching runaway ad spend, diagnosing breaks, and weekly reports](https://studygrokbot.com/issues/2026-12-20/) |
 | 049 | 2026-12-19 | [GrokBot for SEO and AEO: site audits, Search Console data, and AI search visibility](https://studygrokbot.com/issues/2026-12-19/) |
 | 048 | 2026-12-18 | [GrokBot for competitive intelligence: baseline checks, verified signals, and live battlecards](https://studygrokbot.com/issues/2026-12-18/) |
 | 047 | 2026-12-17 | [GrokBot for recruiting: sourcing candidates, interview prep, and scorecard drafts](https://studygrokbot.com/issues/2026-12-17/) |
