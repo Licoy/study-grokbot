@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 053 | 2026-12-23 | [GrokBot for social media: draft-first workflows, voice training, and turning internal work into posts](https://studygrokbot.com/issues/2026-12-23/) |
 | 052 | 2026-12-22 | [GrokBot for video editing: edit plans first, code-driven cuts, and overnight Bot review](https://studygrokbot.com/issues/2026-12-22/) |
 | 051 | 2026-12-21 | [GrokBot for sales calls: two-minute prep briefs, six-part coaching scorecards, and post-call follow-through](https://studygrokbot.com/issues/2026-12-21/) |
 | 050 | 2026-12-20 | [GrokBot for paid media: catching runaway ad spend, diagnosing breaks, and weekly reports](https://studygrokbot.com/issues/2026-12-20/) |
