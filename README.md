@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 055 | 2026-12-25 | [GrokBot for accounting and order-to-cash: five-role splits, read-only manuals, and reconciliation gates](https://studygrokbot.com/issues/2026-12-25/) |
 | 054 | 2026-12-24 | [GrokBot for customer support: read-only shadowing, five daily jobs, and approved incident sweeps](https://studygrokbot.com/issues/2026-12-24/) |
 | 053 | 2026-12-23 | [GrokBot for social media: draft-first workflows, voice training, and turning internal work into posts](https://studygrokbot.com/issues/2026-12-23/) |
 | 052 | 2026-12-22 | [GrokBot for video editing: edit plans first, code-driven cuts, and overnight Bot review](https://studygrokbot.com/issues/2026-12-22/) |
