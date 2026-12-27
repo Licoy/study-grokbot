@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 058 | 2026-12-28 | [GrokBot for post-sales: one chief of staff, promise lists, and account signal watch](https://studygrokbot.com/issues/2026-12-28/) |
 | 057 | 2026-12-27 | [GrokBot for legal ops: counsel 1:1 prep, Slack triage, and read-write contract gates](https://studygrokbot.com/issues/2026-12-27/) |
 | 056 | 2026-12-26 | [GrokBot Data Bot: four core skill packs, reviewed shared memory, and proactive channel reporting](https://studygrokbot.com/issues/2026-12-26/) |
 | 055 | 2026-12-25 | [GrokBot for accounting and order-to-cash: five-role splits, read-only manuals, and reconciliation gates](https://studygrokbot.com/issues/2026-12-25/) |
