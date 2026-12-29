@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 060 | 2026-12-30 | [GrokBot as your creative strategist: learn from winning ads, test one variable at a time, and gate every launch](https://studygrokbot.com/issues/2026-12-30/) |
 | 059 | 2026-12-29 | [GrokBot for founders: one job per bot, closed-loop handoffs, and Team Bots](https://studygrokbot.com/issues/2026-12-29/) |
 | 058 | 2026-12-28 | [GrokBot for post-sales: one chief of staff, promise lists, and account signal watch](https://studygrokbot.com/issues/2026-12-28/) |
 | 057 | 2026-12-27 | [GrokBot for legal ops: counsel 1:1 prep, Slack triage, and read-write contract gates](https://studygrokbot.com/issues/2026-12-27/) |
