@@ -34,6 +34,7 @@ Light, dark and auto themes, full English and Simplified Chinese versions, and s
 <!-- ISSUES:START -->
 | # | Date | Title |
 | --- | --- | --- |
+| 062 | 2027-01-01 | [GrokBot as your deal desk: approval notes built on customer quotes, tracked commitments, and approve-before-write CRM updates](https://studygrokbot.com/issues/2027-01-01/) |
 | 061 | 2026-12-31 | [GrokBot design critique: rank issues by user friction, track fixes across versions, and keep designers in charge](https://studygrokbot.com/issues/2026-12-31/) |
 | 060 | 2026-12-30 | [GrokBot as your creative strategist: learn from winning ads, test one variable at a time, and gate every launch](https://studygrokbot.com/issues/2026-12-30/) |
 | 059 | 2026-12-29 | [GrokBot for founders: one job per bot, closed-loop handoffs, and Team Bots](https://studygrokbot.com/issues/2026-12-29/) |
